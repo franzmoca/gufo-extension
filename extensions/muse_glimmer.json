@@ -27,15 +27,15 @@
   },
   "releases": [
     {
-      "version": "0.6.0",
-      "revision": "32df77fdc16760995e89dac12521f0b0533049f2",
-      "digest": "sha256:9c502fe954ca54349ba8f2587c885e53b82ddf6706195923b07f57d55c50ab02",
+      "version": "0.6.1",
+      "revision": "d13081140a96c32a291b989871da3e7aee9a6361",
+      "digest": "sha256:c25476d19085e0fc35576b7bf28b5e94d0f4c7486bb5d62bafb1ef34c2379a9a",
       "api_version": ">= 0.3.116",
       "platforms": [
         "linux",
         "windows"
       ],
-      "notes": "Now franzmoca's extension, for Muse Glimmer 1.5 30B only. For Muse Glimmer 1.0, the Jacobian lens or BF16, use muse_legacy; the two can't be installed together. Built on Gufo 0.44.0; Windows needs a newer Gufo. Runs Meta's INT4 safetensors and Unsloth's UD-Q4_K_XL and UD-IQ4_XS GGUF files with DFlash2, images and tool calls.",
+      "notes": "Now franzmoca's extension, for Muse Glimmer 1.5 30B only. For Muse Glimmer 1.0, the Jacobian lens or BF16, use muse_legacy; the two can't be installed together. Built and tested on Gufo 0.44.0 on Linux; Windows was tested only on a later Gufo main. Runs Meta's INT4 safetensors and Unsloth's UD-Q4_K_XL and UD-IQ4_XS GGUF files with DFlash2, images and tool calls.",
       "benchmarks": "docs/models/muse-glimmer-1.5-30b/benchmarks.json"
     }
   ]
